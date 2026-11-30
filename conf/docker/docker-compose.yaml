@@ -781,7 +781,6 @@ services:
       - ./tool/mayfly:/app/tool/mayfly
       - ./conf/depends_on_order/entrypoint_cm_cicada.sh:/tool/entrypoint.sh
       - ./conf/cm-cicada/conf:/conf:rw
-      - ./conf/cm-cicada/example:/lib/airflow/example:ro
       - ./conf/cm-cicada/_airflow:/_airflow:rw
       - ./data/cm-cicada/cicada_root:/cicada_root:rw
     environment:
